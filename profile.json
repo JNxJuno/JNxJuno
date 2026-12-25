@@ -2,7 +2,7 @@
   "version": 1,
   "login": "JNxJuno",
   "seed": "#202C43",
-  "seedFromAvatar": true,
+  "seedFromAvatar": false,
   "scheme": "tonalSpot",
   "motion": true,
   "iconFill": true,
@@ -20,7 +20,7 @@
   "hidden": [],
   "hero": {
     "greeting": "Sup,",
-    "name": "",
+    "name": "Juto",
     "subtitle": "I like to hit the gym",
     "typing": true,
     "avatarShape": "cookie",
@@ -39,15 +39,15 @@
     "title": "About me",
     "items": [
       {
-        "icon": "person",
-        "label": "Like to play games on steam"
+        "icon": "brand:steam",
+        "label": "I like to play games on steam"
       },
       {
-        "icon": "code",
-        "label": "The Gym"
+        "icon": "sports_gymnastics",
+        "label": "The gym"
       },
       {
-        "icon": "palette",
+        "icon": "music_note_2",
         "label": "listening to music"
       }
     ]
@@ -85,7 +85,7 @@
           },
           {
             "icon": "brand:gnometerminal",
-            "label": "The Terminal"
+            "label": "The terminal"
           }
         ]
       }
@@ -95,7 +95,7 @@
     "source": "pinned",
     "repos": [],
     "overrides": {},
-    "empty": "Look at the description yourself",
+    "empty": "No description yet.",
     "fork": "Fork"
   },
   "stats": {
@@ -110,9 +110,9 @@
     "showLanguages": true
   },
   "streak": {
-    "title": "Streak",
-    "current": "Could be my streak idk",
-    "longest": "Maybe this year",
+    "title": "Maybe my streak",
+    "current": "maybe my current streak idk",
+    "longest": "could be the longest streak",
     "days": "days"
   },
   "socials": {
@@ -127,7 +127,7 @@
       }
     ],
     "variant": "chip",
-    "fill": "outlined",
+    "fill": "tonal",
     "card": true
   },
   "buttons": {
