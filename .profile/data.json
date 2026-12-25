@@ -1,0 +1,231 @@
+{
+ "key": "685efea",
+ "stars": 2,
+ "contributions": 127,
+ "repos": 8,
+ "followers": 0,
+ "languages": [
+  [
+   "Haxe",
+   7724156
+  ],
+  [
+   "C++",
+   1519164
+  ],
+  [
+   "QML",
+   683327
+  ],
+  [
+   "C",
+   287370
+  ],
+  [
+   "GLSL",
+   102462
+  ],
+  [
+   "ActionScript",
+   55831
+  ],
+  [
+   "JavaScript",
+   37789
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 0,
+    "day": 6,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 7,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 8,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 9,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 10,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 11,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 12,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 13,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 14,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 15,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 16,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 17,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 18,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 19,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 20,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 21,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 22,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 23,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 24,
+    "today": false
+   },
+   {
+    "c": 6,
+    "day": 25,
+    "today": true
+   },
+   null
+  ]
+ ],
+ "streak": {
+  "current": 1,
+  "longest": 4
+ },
+ "pins": [],
+ "all": [
+  {
+   "name": "Jutos-Website",
+   "url": "https://github.com/JNxJuno/Jutos-Website",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "CSS",
+   "topics": []
+  },
+  {
+   "name": "Momentum",
+   "url": "https://github.com/JNxJuno/Momentum",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "nightmargin",
+   "url": "https://github.com/JNxJuno/nightmargin",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "QML",
+   "topics": [
+    "dotfiles",
+    "matugen",
+    "niri",
+    "niri-dotfiles",
+    "quickshell"
+   ]
+  },
+  {
+   "name": "profile-readme-generator",
+   "url": "https://github.com/JNxJuno/profile-readme-generator",
+   "text": "🎨 Enhance your GitHub profile with this amazing tool, which allows you to create a personalized README quickly and easily. This profile README generator is the best you'll find 🚀",
+   "fork": true,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "JNxJuno",
+   "url": "https://github.com/JNxJuno/JNxJuno",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "register",
+   "url": "https://github.com/JNxJuno/register",
+   "text": "Grab your own sweet-looking '.is-a.dev' subdomain.",
+   "fork": true,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "Funkin-Lua",
+   "url": "https://github.com/JNxJuno/Funkin-Lua",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Haxe",
+   "topics": []
+  },
+  {
+   "name": "Project-Juto",
+   "url": "https://github.com/JNxJuno/Project-Juto",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Haxe",
+   "topics": []
+  }
+ ]
+}

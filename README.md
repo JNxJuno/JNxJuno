@@ -8,10 +8,6 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tech stack"></picture>
 
-<a href="https://github.com/JNxJuno/Jutos-Website"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-jutos-website-dark.svg"><img src="assets/project-jutos-website-light.svg" width="49%" alt="Jutos-Website"></picture></a>&nbsp;<a href="https://github.com/JNxJuno/Momentum"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-momentum-dark.svg"><img src="assets/project-momentum-light.svg" width="49%" alt="Momentum"></picture></a>
-
-<a href="https://github.com/JNxJuno/JNxJuno"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-jnxjuno-dark.svg"><img src="assets/project-jnxjuno-light.svg" width="49%" alt="JNxJuno"></picture></a>&nbsp;<a href="https://github.com/JNxJuno/nightmargin"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-nightmargin-dark.svg"><img src="assets/project-nightmargin-light.svg" width="49%" alt="nightmargin"></picture></a>
-
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg"><img src="assets/streak-light.svg" width="100%" alt="Streak"></picture>
